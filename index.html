@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+	<form method="" action="">
+
+	<fieldset id="prvi"> Izaberi boju<br/>
+		<input type="radio" name="boja" value="blue" onclick="boji()">
+		<label>Plava</label><br/>
+		<input type="radio" name="boja" value="red" onclick="boji()">
+		<label>Crvena</label>
+		<br/>
+		<input type="radio" name="boja" value="yellow" onclick="boji()">
+		<label>Zuta</label><br/>
+	</fieldset>
+	
+	<fieldset id="drugi"> Izaberi font<br/>
+		<input type="radio" name="font" value="Arial" onclick="promeniFont()">
+		<label>Arial</label><br/>
+		<input type="radio" name="font" value="Verdana" onclick="promeniFont()">
+		<label>Verdana</label>
+		<br/>
+		<input type="radio" name="font" value="Consolas" onclick="promeniFont()">
+		<label>Consolas</label><br/>
+	</fieldset>
+
+	<fieldset id="treci"> Izaberi font<br/>
+		<select id="font1" onclick="promeniFont1()">
+			<option>---</option>
+			<option value="Arial">Arial</option>
+			<option value="Verdana">Verdana</option>
+			<option value="Consolas">Consolas</option>
+		</select>
+	</fieldset>
+	<fieldset id="cetvrti"> Izaberi godisnje doba<br/>
+		<input type="checkbox" value="zima" name="godDoba">
+		<label>Zima</label>
+		<input type="checkbox" value="prolece" name="godDoba">
+		<label>Prolece</label>
+		<input type="checkbox" value="leto" name="godDoba">
+		<label>Leto</label>
+		<input type="checkbox" value="jesen" name="godDoba">
+		<label>Jesen</label>
+		<br/><br/>
+		<label>Unesi kod</label>
+		<input type="text" id="kod" placeholder="ddd/dd-dddd" onfocus="poljeUFokusu()" onblur="resetuj()">
+		<span id="greskaKod"></span>
+		<br/>
+		<input type="button" value="Ispisi" onclick="pisiDoba()">
+		<span id="doba"></span>
+	</fieldset>
+	
+	<input type="button" value="Proveri" onclick="provera()">
+	<span id="ispis"></span>
+	<br/><br/>
+	<input type="submit" value="Posalji">
+	</form>
+	<script src="scripts.js"></script>
+</body>
+</html>
